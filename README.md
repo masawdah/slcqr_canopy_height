@@ -16,12 +16,12 @@ conda activate my-env
 Open `reproduce_paper.ipynb` from this folder and run all cells.
 
 1. Setup: paths and settings.
-2. Data and model: loads the data splits and the trained quantile network, predicts the quantiles and computes the calibration nonconformity scores. The network is not retrained. Figure 1.
-3. Variogram: fits the variogram of the calibration scores, giving `effective_range` = 1403.3 m and `h_geo` = 467.8 m. Figure 6.
-4. Experiment 1, dense calibration and bandwidth sensitivity: QR, GCQR and SLCQR with all calibration data. Table 1; Figures 7, 8, A.16, A.17.
-5. Experiment 2, spatial sampling designs: five designs, n = 100, 200 and 300, 30 layouts each. Table 2; Figures 3, 9, B.18, B.19.
-6. Experiment 3, geolocation error along GEDI-like tracks: n = 400, 10 layouts with 100 geolocation-error realizations each. Table 3; Figures 4, 5, 10, 11, 12, 13.
-7. Experiment 4, geolocation error at real GEDI footprint locations: 142 footprints, 100 realizations. Table 4; Figures 2, 14, 15.
+2. Data and model: loads the data splits and the trained quantile network, predicts the quantiles and computes the calibration nonconformity scores. 
+3. Variogram: fits the variogram of the calibration scores. 
+4. Experiment 1, dense calibration and bandwidth sensitivity.
+5. Experiment 2, spatial sampling designs.
+6. Experiment 3, geolocation error along GEDI-like tracks.
+7. Experiment 4, geolocation error at real GEDI footprint locations.
 
 The notebook saves each figure to `figures/` as PDF and PNG right after its step and shows it under the cell. Experiments 2, 3 and 4 take a long time. To skip an experiment whose results are already in `results/`, set it to `False` in `RUN_EXPERIMENT` in the setup cell; its figures are still drawn from the saved results.
 
